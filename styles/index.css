@@ -1,39 +1,55 @@
 @import url(../styles/modal.css);
+@import url(../styles/fonts.css);
 
 :root {
     --color-pink-salmon: #EBB2C3;
     --color-pink-pastel: #FDC5F5;
     --color-fresa-crema: #F7AEF8;
-    --color-purpura: #B388EB;
+    --color-purpura: #b388eb;
     --color-blue-pastel: #8BE2F8;
     --color-mora: #8093F1;
     --color-blue: #3785D8;
     --color-blue-rey: #1C1DAB;
     --color-blue-fuerte: #1E0F75;
-}
 
-.lobster-regular {
-    font-family: "Lobster", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-}
 
+}
 
 body {
-    /* sólo toma el tamaño específico del contenedo */
-    /*background-repeat: no-repeat;*/
-    /*se repite una vez y ocupe todo el alto/ancho del contenedor*/
-    background-attachment: fixed;
-    background-image: linear-gradient(var(--color-blue-rey), var(--color-blue-fuerte), var(--color-mora));
-
+    background-color: var(--color-fresa-crema);
+    color: var(--color-blue-fuerte);
+    font-family: "Sniglet", system-ui;
 }
 
-
-
+/** ========== STAR: NAVBAR ========== */
 .navbar {
-    background-color: var(--color-blue-fuerte) !important;
-    color: var(--color-blue-pastel) !important;
+    margin: 1rem;
+    padding: 1rem;
+    color: var(--color-blue-pastel);
+    justify-content: center;
+    background-color: var(--color-purpura);
+    border-radius: 3rem 3rem 3rem 3rem;
 }
+
+.navbar a {
+    text-align: center;
+    border-radius: 2rem 2rem 2rem 2rem;
+    padding: 0.5rem 2rem;
+    color: white;
+    opacity: 0.6;
+}
+
+.navbar a:hover {
+    background-color: rgb(255, 255, 255);
+    border-radius: 2rem 2rem 2rem 2rem;
+    font-size: 1.1rem;
+    box-shadow: 5px 5px 10px var(--color-blue-pastel), -5px -5px 10px var(--color-fresa-crema);
+    color: var(--color-blue);
+    opacity: 1;
+}
+
+/** ========== END: NAVBAR ========== */
+
 
 .iconBtnExit {
     background-color: var(--color-blue);
@@ -48,8 +64,9 @@ body {
     margin: 5px;
 }
 
+/** ========== STAR: Banner ========== */
 .format-banner {
-    padding: 3rem;
+    padding: 1rem;
     /*background-image: linear-gradient(var(--color-blue-fuerte), var(--color-blue));*/
     background-image: url("../img/BannerDesarrollo.png");
     align-items: center;
@@ -74,6 +91,7 @@ body {
     opacity: 0.8;
 }
 
+/** ============== STAR: Formatos de titulos ============== */
 .title-format {
     font-size: 3rem;
     font-weight: 800;
@@ -90,6 +108,16 @@ body {
     -webkit-text-fill-color: transparent;
 }
 
+
+.txt-format {
+    font-size: 2rem;
+    font-weight: 800;
+    background: linear-gradient(to left, var(--color-pink-pastel), var(--color-blue-pastel));
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/** ============== END: Formatos de titulos ============== */
 
 .card-skill div {
     background-color: white;
@@ -172,3 +200,28 @@ body {
         border-radius: 50%;
     }
 }
+
+
+/** =============== STAR: Footer =============== */
+.band-section-blue-fuerte {
+    padding: 2rem;
+    margin: 0rem;
+    background-color: var(--color-blue-fuerte);
+    color: var(--color-blue-pastel);
+    align-items: center;
+    justify-items: center;
+    align-content: center;
+    box-shadow: 0 0 0 0.5em var(--color-blue-rey), 0 0 0 1em var(--color-blue);
+}
+
+/** =============== END: Footer =============== */
+
+/** =============== STAR: my-hideout =============== */
+.my-hideout {
+    padding: 1rem;
+    margin: 1rem;
+    justify-content: center;
+    display: flex;
+}
+
+/** =============== END: my-hideout =============== */

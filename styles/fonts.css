@@ -1,0 +1,28 @@
+/*? ========= STRAT: Lobster ========= */
+@import url('https://fonts.googleapis.com/css2?family=Lobster&family=Sniglet:wght@400;800&display=swap');
+
+.lobster-regular {
+    font-family: "Lobster", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/*? ========= END: Lobster ========= */
+
+
+/*? ========= STRAT: Sniglet ========= */
+@import url('https://fonts.googleapis.com/css2?family=Sniglet:wght@400;800&display=swap');
+
+.sniglet-regular {
+    font-family: "Sniglet", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.sniglet-extrabold {
+    font-family: "Sniglet", system-ui;
+    font-weight: 800;
+    font-style: normal;
+}
+
+/*? ========= END: Sniglet ========= */
