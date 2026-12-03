@@ -1,0 +1,23 @@
+/** =============== STAR: my-hideout =============== */
+.my-hideout {
+    padding: 1rem;
+    margin: 1rem;
+    justify-content: center;
+    display: flex;
+    width: 100%;
+    height: auto;
+}
+
+/** =============== END: my-hideout =============== */
+
+
+/** =============== STAR: Pizarra =============== */
+.div-pizzarra {
+    position: absolute;
+    top: 25rem;
+    left: 2rem;
+    max-width: 100%;
+    height: auto;
+}
+
+/** =============== END: Pizarra =============== */
